@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Amelia Pellerin</title>
+     <link rel="apple-touch-icon" sizes="180x180" href="https://horphhe.github.io/portfolio-amelia-pellerin//apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="https://horphhe.github.io/portfolio-amelia-pellerin//favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="https://horphhe.github.io/portfolio-amelia-pellerin//favicon-16x16.png">
+<link rel="manifest" href="https://horphhe.github.io/portfolio-amelia-pellerin//site.webmanifest">
+<style>
+    body {
+  background-color: white;
+  margin: 0;
+  background-image: url("image-desktop.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+}
+
+.fullscreen-image {
+  width: 100vw;
+  height: 100vh;
+  object-fit: cover;
+  display: block;
+}
+.mail-icon {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+}
+
+.mail-icon img {
+  width: 80px;
+  height: auto;
+  display: block;
+}
+
+.mail-icon img {
+  width: 80px;
+  transition: transform 0.2s ease;
+}
+
+.mail-icon:hover img {
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  body {
+    background-image: url("image-mobile.png");
+  }
+  
+}
+</style>
+</head>
+<body>
+    <picture>
+  <source srcset="image-mobile.png" media="(max-width: 768px)">
+  <img src="image-desktop.png" class="fullscreen-image" alt="Site en construction :(">
+  </picture>
+    <a href="mailto:pellerin.amelia@icloud.com" class="mail-icon">
+    <img src="icon-mail.png" alt="Contact">
+</a>
+</body>
